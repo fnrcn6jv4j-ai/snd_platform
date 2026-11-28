@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SND PLATFORM</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d18;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #0c1424;
+            border-bottom: 1px solid #1d2b42;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00c8ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #00c8ff;
+        }
+
+        .hero p {
+            color: #aab6ca;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        button {
+            background: #00c8ff;
+            color: #080d18;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 40px 8%;
+        }
+
+        .card {
+            background: #111c30;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #243650;
+        }
+
+        .card h2 {
+            color: #00c8ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #aab6ca;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #77859c;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SND PLATFORM</div>
+
+        <nav>
+            <a href="#zones">Зоналар</a>
+            <a href="#education">Обучение</a>
+            <a href="#robots">Роботтар</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Трейдингтің жаңа деңгейі — <span>SND</span></h1>
+
+        <p>
+            Зоналар, анализ, обучение және роботтар
+            бір платформада.
+        </p>
+
+        <button onclick="alert('SND платформасына қош келдіңіз!')">
+            Платформаға кіру
+        </button>
+    </section>
+
+    <section class="sections">
+
+        <div class="card" id="zones">
+            <h2>Trading Zones</h2>
+            <p>
+                Нарықтағы негізгі Buy және Sell зоналарын
+                бақылауға арналған бөлім.
+            </p>
+        </div>
+
+        <div class="card" id="education">
+            <h2>Обучение</h2>
+            <p>
+                Зоналармен қалай жұмыс істеу керек,
+                стратегиялар және трейдинг сабақтары.
+            </p>
+        </div>
+
+        <div class="card" id="robots">
+            <h2>Trading Robots</h2>
+            <p>
+                Автоматтандырылған сауда роботтары
+                және олардың жұмыс істеу жүйесі.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        ©️ 2026 SND — Союз Настоящих Денег Трейдеров
+    </footer>
+
+</body>
+</html>
